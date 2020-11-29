@@ -1,5 +1,4 @@
 - [ ] мотоцикл (спортивный, а не чоппер)
-- [ ] LEATHERMAN TREAD LT BLACK
 - донат [ОВД-Инфо](https://donate.ovdinfo.org/)
 - донат [Медиазоне](https://donate.zona.media/)
 - донат [Приюту верность](https://vernost67.ru/)
