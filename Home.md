@@ -1,6 +1,7 @@
 - [ ] мотоцикл (спортивный, а не чоппер)
-- [ ] яндекс-станцию
-- [ ] raspberry pi
+- [ ] Philips OneBlade Pro Face + Body QP6650
+- [ ] Лазерный дальномер
+- [ ] Оптический дальномер
 - донат [ОВД-Инфо](https://donate.ovdinfo.org/)
 - донат [Медиазоне](https://donate.zona.media/)
 - донат [Приюту верность](https://vernost67.ru/)
