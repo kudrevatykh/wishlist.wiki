@@ -1,5 +1,6 @@
 - [ ] мотоцикл (спортивный, а не чоппер)
-- [ ] Philips OneBlade Pro Face + Body QP6650
+- [ ] Flipper Zero
+- [ ] Samsung galaxy ring
 - [ ] Лазерный дальномер
 - [ ] Оптический дальномер
 - донат [ОВД-Инфо](https://donate.ovdinfo.org/)
