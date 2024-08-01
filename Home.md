@@ -1,7 +1,6 @@
 - [ ] мотоцикл (спортивный, а не чоппер)
 - [ ] Flipper Zero
 - [ ] Samsung galaxy ring
-- [ ] Лазерный дальномер
 - [ ] Оптический дальномер
 - донат [ОВД-Инфо](https://donate.ovdinfo.org/)
 - донат [Медиазоне](https://donate.zona.media/)
