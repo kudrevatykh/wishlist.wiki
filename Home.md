@@ -2,5 +2,6 @@
 - [ ] Flipper Zero
 - [ ] Samsung galaxy ring
 - [ ] Оптический дальномер
+- [ ] Турбопечку-щепочницу (с вентилятором)
 - донат [ОВД-Инфо](https://donate.ovdinfo.org/)
 - донат [Медиазоне](https://donate.zona.media/)
