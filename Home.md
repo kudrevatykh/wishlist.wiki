@@ -1,9 +1,7 @@
 - [ ] мотоцикл (спортивный, а не чоппер)
-- [ ] Flipper Zero
 - [ ] Samsung galaxy ring
 - [ ] Оптический дальномер
 - [ ] Турбопечку-щепочницу (с вентилятором)
 - [ ] Датчик CO2, влажности и температуры с zigbee
-- [x] Wacaco minipresso/nanopresso
 - донат [ОВД-Инфо](https://donate.ovdinfo.org/)
 - донат [Медиазоне](https://donate.zona.media/)
