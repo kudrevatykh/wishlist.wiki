@@ -2,6 +2,7 @@
 - [ ] Samsung galaxy ring
 - [ ] Оптический дальномер
 - [ ] Фонарь petzl ACTIK
+- [ ] Роутер gl inet mudi 2/7
 - [ ] Датчик CO2, влажности и температуры с zigbee
 - донат [ОВД-Инфо](https://donate.ovdinfo.org/)
 - донат [Медиазоне](https://donate.zona.media/)
